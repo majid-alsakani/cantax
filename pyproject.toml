@@ -1,0 +1,18 @@
+[project]
+name = "cantax"
+version = "0.1.0"
+description = "Exact Canadian sales tax (GST/HST/PST/QST) engine and API"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Majid Al-Sakani" }]
+dependencies = []
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.5", "fastapi>=0.110"]
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["cantax"]
+[tool.ruff]
+line-length = 110
